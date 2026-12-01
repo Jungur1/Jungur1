@@ -6,7 +6,9 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 - **Portfolio (Live)**: https://jungur1.github.io/jungur1-portfolio/
 - **Playable FPGA 3D Aim Trainer (Bit-Exact Sim)**: https://jungur1.github.io/jungur1-portfolio/demos/fpga-aim-trainer/
 - **Instant Live Demo (120m Study Ledger PWA)**: https://jungur1.github.io/jungur1-portfolio/demos/study-ledger/
-- **HFSS Superconducting Qubit Report (PDF)**: https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf
+- **HFSS 4Q Ring EM Cross-Verification Report (PDF)**: https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_4Q_CrossVerification_Report_2026.pdf
+- **HFSS 2Q CSDTC Redesign Report (PDF)**: https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf
+- **Ansys-Free CSDTC Analysis Repo**: https://github.com/Jungur1/csdtc-qubit-coupler-analysis
 - **Contact**: [won050203@korea.ac.kr](mailto:won050203@korea.ac.kr)
 
 ---
@@ -33,12 +35,14 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
   - Integrates with [`KUrowser`](https://github.com/leetae9yu/KUrowser) to sync university LMS materials without duplication (`sync_state.json`).
   - Runs a dual-engine AI pipeline (Claude Code + Gemini) that reads PDF figures/equations and generates 3-tier exam notes (core summary, Python-verified practice problems, 1-page cheat sheet).
 
-### 4. Superconducting Qubit Coupler (CSDTC) Electromagnetic Redesign
+### 4. Superconducting Qubit Coupler (CSDTC) Electromagnetic Redesign & 4Q Ring Audit
+- **Repo (Ansys-Free)**: https://github.com/Jungur1/csdtc-qubit-coupler-analysis · **Reports**: [4Q Cross-Verification PDF](https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_4Q_CrossVerification_Report_2026.pdf) · [2Q Redesign PDF](https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf)
 - **Context**: Korea University Quantum Society (`QUICK`) — Transmon Pad & Junction Modeling
-- **Stack**: Ansys HFSS (Eigenmode / 5-port BBQ / EPR), Q3D, Python (`SciPy`, `NumPy`)
+- **Stack**: Ansys HFSS (Eigenmode / 5-port BBQ / EPR), Q3D, 12-Mode RSPT2, Python (`SciPy`, `NumPy`, `pytest`)
 - **Highlights**:
-  - Reproduced the capacitive-shunted double-transmon coupler (Li et al., arXiv:2503.03053) 2Q+coupler cell and diagnosed a 3.5x static-vs-full-wave `ZZ` crosstalk degradation caused by ground-return coupling (`C12 < 0`).
-  - Engineered a fabricable CPW + airbridge + TSV redesign achieving **5-port BBQ `-39.6 kHz` / EPR `-38.7 kHz`** (0.9 kHz agreement), dressed modes within **0.15%**, **100% `|ZZ| ≤ 50 kHz`** across a ±5% sweep, and **−17.1 dB** return-current reduction.
+  - Reproduced the capacitively shunted double-transmon coupler (Li et al., arXiv:2503.03053) 2Q+coupler cell and diagnosed a 3.5x static-vs-full-wave `ZZ` crosstalk degradation caused by ground-return coupling (`C12 < 0`).
+  - Engineered a fabricable CPW + airbridge + TSV redesign (`cpw_retuned`) achieving **5-port BBQ `-39.6 kHz` / EPR `-38.7 kHz`** (0.9 kHz agreement), dressed modes within **0.15%**, **100% `|ZZ| ≤ 50 kHz`** across a ±5% sweep, **−17.1 dB** return-current reduction, **1,395× ON/OFF** (`Φ=0` vs `Φ=0.5`), and **99.66% CZ fidelity (172.4 ns)**.
+  - Independently cross-verified the team's 4Q full-ring baseline (`HFSS_4th`) using a 12-mode additive dressed RSPT2 solver and 6 HFSS + 1 Q3D controlled runs: caught a diagonal `Q2–Q4 01–12` near-collision and showed **8 planar airbridges + central TSV** achieve neighbor idle `|ZZ| = 18.43–35.05 kHz`, diagonal `Q2–Q4 −0.248 kHz` (**208× suppression**), spectator shift `≤ 0.091 kHz`, and 4-edge **CZ 99.45–99.71% (119–297 ns)**.
 
 ---
 
