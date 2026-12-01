@@ -4,6 +4,7 @@
 Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production Web Apps**.
 
 - **Portfolio (Live)**: https://jungur1.github.io/jungur1-portfolio/
+- **Playable FPGA 3D Aim Trainer (Bit-Exact Sim)**: https://jungur1.github.io/jungur1-portfolio/demos/fpga-aim-trainer/
 - **Instant Live Demo (120m Study Ledger PWA)**: https://jungur1.github.io/jungur1-portfolio/demos/study-ledger/
 - **HFSS Superconducting Qubit Report (PDF)**: https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf
 
@@ -11,31 +12,32 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 
 ## Featured Systems
 
-### 1. Duet — Student Council Handover Portal
+### 1. FPGA 3D Aim Trainer — Frameless 60 fps Raycasting RTL & Bit-Exact Web Sim
+- **Playable Demo**: https://jungur1.github.io/jungur1-portfolio/demos/fpga-aim-trainer/ · **Repo**: https://github.com/Jungur1/fpga-3d-aim-trainer
+- **Stack**: Verilog HDL (Spartan-7 `xc7s75`), Xilinx Vivado, Yosys CXXRTL, Python Golden Model, Browser JS Simulator
+- **Highlights**:
+  - Frameless 800-column real-time 3D DDA raycasting at **33.33 MHz, 60 fps** with 4 game modes and full board peripherals (TFT, Text LCD, 7-seg, LED, RGB, piezo, stepper motor, UART).
+  - Synthesized via Yosys 7-series: **6.2K LUT, 2K FF, 28 DSP48E1, 1 RAMB36, 0 latches**.
+  - Verified bit-exact across **384,000 pixels (0 mismatches)** between CXXRTL, Python golden model, and browser simulator, plus a **100M-cycle (172-frame)** automated gameplay verification (3/3 hits, UART checksum pass).
+
+### 2. Duet — Student Council Handover Portal
 - **Live**: https://duet-handover.vercel.app *(repository kept private for internal council data)*
 - **Stack**: Vercel, Firebase Auth (Custom Token), Cloud Firestore RBAC, JavaScript, Automated E2E & Security Checks
 - **Role**: Solo end-to-end build in collaboration with AI coding agents — product planning, frontend UI, Firestore role-based access control (`firestore.rules`), security/E2E verification gates, and production deployment.
 
-### 2. Study Hub — Dual-Engine AI Desktop Study App
+### 3. Study Hub — Dual-Engine AI Desktop Study App
 - **Repo**: https://github.com/Jungur1/study-hub
 - **Stack**: Python, Claude Code CLI (`claude -p`), Gemini API, `KUrowser` LMS Sync, WebView UI
 - **Highlights**:
   - Integrates with [`KUrowser`](https://github.com/leetae9yu/KUrowser) to sync university LMS materials without duplication (`sync_state.json`).
   - Runs a dual-engine AI pipeline (Claude Code + Gemini) that reads PDF figures/equations and generates 3-tier exam notes (core summary, Python-verified practice problems, 1-page cheat sheet).
-  - Unifies earlier standalone pipelines (`exam_prep`, `lecture_ai`, syllabus auto-classifier) into one daily desktop workflow.
 
-### 3. Superconducting Qubit Coupler (CSDTC) Electromagnetic Redesign
+### 4. Superconducting Qubit Coupler (CSDTC) Electromagnetic Redesign
 - **Context**: Korea University Quantum Society (`QUICK`) — Transmon Pad & Junction Modeling
 - **Stack**: Ansys HFSS (Eigenmode / 5-port BBQ / EPR), Q3D, Python (`SciPy`, `NumPy`)
 - **Highlights**:
   - Reproduced the capacitive-shunted double-transmon coupler (Li et al., arXiv:2503.03053) 2Q+coupler cell and diagnosed a 3.5x static-vs-full-wave `ZZ` crosstalk degradation caused by ground-return coupling (`C12 < 0`).
   - Engineered a fabricable CPW + airbridge + TSV redesign achieving **5-port BBQ `-39.6 kHz` / EPR `-38.7 kHz`** (0.9 kHz agreement), dressed modes within **0.15%**, **100% `|ZZ| ≤ 50 kHz`** across a ±5% sweep, and **−17.1 dB** return-current reduction.
-
-### 4. 4-bit Simple Computer & FPGA Peripherals
-- **Context**: Digital Systems Lab (KECE)
-- **Stack**: Verilog HDL, Xilinx Vivado, FPGA Board
-- **Highlights**:
-  - Designed a modular 4-bit CPU (Control Unit, Datapath, Register File, Memory) in Verilog HDL, verified via simulation testbenches, and drove keypad, 7-segment, and LCD peripherals on physical FPGA hardware.
 
 ---
 
@@ -46,7 +48,7 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 | **120m Study Ledger (PWA)** | Swiss Editorial offline-first focus timer & daily study ledger (zero-dependency PWA) | [Live Demo](https://jungur1.github.io/jungur1-portfolio/demos/study-ledger/) · [Repo](https://github.com/Jungur1/study-ledger-pwa) |
 | **AI-Native Hackathon Starter Kit** | 10-second try-it-now Next.js 16 starter with presets, Vercel Analytics & feedback widget | [Live Starter](https://ku-hashed-hackathon-2026.vercel.app) |
 | **KakaoTalk Morning Weather Bot** | Serverless 07:30 KST weather & fine-dust briefing via GitHub Actions + Kakao REST API | [Repo](https://github.com/Jungur1/kakao-weather-bot) |
-| **Personal Portfolio Site** | Swiss Editorial portfolio showcasing live demos, HFSS figures & architecture diagrams | [Live Site](https://jungur1.github.io/jungur1-portfolio/) · [Repo](https://github.com/Jungur1/jungur1-portfolio) |
+| **Personal Portfolio Site** | Swiss Editorial portfolio showcasing playable demos, HFSS figures & architecture diagrams | [Live Site](https://jungur1.github.io/jungur1-portfolio/) · [Repo](https://github.com/Jungur1/jungur1-portfolio) |
 
 ---
 
@@ -54,6 +56,6 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Hardware & Physics** | Verilog HDL, FPGA (Vivado), Ansys HFSS / Q3D, Python (`NumPy`, `SciPy`, `Qiskit`) |
+| **Hardware & Physics** | Verilog HDL, FPGA (Spartan-7 / Vivado / Yosys), Ansys HFSS / Q3D, Python (`NumPy`, `SciPy`, `Qiskit`) |
 | **Web & Cloud** | TypeScript, Next.js, Vanilla PWA, Tailwind CSS, Firebase (Auth / Firestore RBAC), Vercel, GitHub Actions |
 | **AI-Native Workflow** | Claude Code, Antigravity, Gemini / OpenAI / Anthropic APIs, Multimodal PDF & Audio Pipelines |
