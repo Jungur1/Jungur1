@@ -7,6 +7,7 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 - **Playable FPGA 3D Aim Trainer (Bit-Exact Sim)**: https://jungur1.github.io/jungur1-portfolio/demos/fpga-aim-trainer/
 - **Instant Live Demo (120m Study Ledger PWA)**: https://jungur1.github.io/jungur1-portfolio/demos/study-ledger/
 - **HFSS Superconducting Qubit Report (PDF)**: https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf
+- **Contact**: [won050203@korea.ac.kr](mailto:won050203@korea.ac.kr)
 
 ---
 
