@@ -1,7 +1,8 @@
 ﻿# Jun Hyuk Won (원준혁)
 
 **Electrical Engineering Track @ Korea University** (Division of Interdisciplinary Studies)  
-Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production Web Apps**.
+Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production Web Apps**.  
+Currently interested in **optimization with quantum information technology and actually building it** — from qubit chip layout to FPGA control (learning Qiskit Metal & QICK).
 
 - **Portfolio (Live)**: https://jungur1.github.io/jungur1-portfolio/
 - **Playable FPGA 3D Aim Trainer (Bit-Exact Sim)**: https://jungur1.github.io/jungur1-portfolio/demos/fpga-aim-trainer/
@@ -34,6 +35,7 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 - **Highlights**:
   - Integrates with [`KUrowser`](https://github.com/leetae9yu/KUrowser) to sync university LMS materials without duplication (`sync_state.json`).
   - Runs a dual-engine AI pipeline (Claude Code + Gemini) that reads PDF figures/equations and generates 3-tier exam notes (core summary, Python-verified practice problems, 1-page cheat sheet).
+  - Follow-up **Study Hub v3** (in development): local-first semester workspace with a deterministic GPA/risk engine (no LLM guessing) and a zero-CDN offline mobile PWA.
 
 ### 4. Superconducting Qubit Coupler (CSDTC) Electromagnetic Redesign & 4Q Ring Audit
 - **Repo (Ansys-Free)**: https://github.com/Jungur1/csdtc-qubit-coupler-analysis · **Reports**: [4Q Cross-Verification PDF](https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_4Q_CrossVerification_Report_2026.pdf) · [2Q Redesign PDF](https://jungur1.github.io/jungur1-portfolio/assets/docs/CSDTC_HFSS_Report_2026.pdf)
@@ -51,9 +53,23 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 | Project | Summary | Links |
 | :--- | :--- | :--- |
 | **120m Study Ledger (PWA)** | Swiss Editorial offline-first focus timer & daily study ledger (zero-dependency PWA) | [Live Demo](https://jungur1.github.io/jungur1-portfolio/demos/study-ledger/) · [Repo](https://github.com/Jungur1/study-ledger-pwa) |
-| **AI-Native Hackathon Starter Kit** | 10-second try-it-now Next.js 16 starter with presets, Vercel Analytics & feedback widget | [Live Starter](https://ku-hashed-hackathon-2026.vercel.app) |
+| **VerifyLab (검산노트)** | STEM mock-exam generator: Gemini drafts problems, an isolated Python/SymPy sandbox executes every `assert` and auto-repairs failures | *Private repo* |
+| **AI Quota Widget** | Android home-screen widget showing remaining Claude / Antigravity quota like a battery (Kotlin + PC bridge via private Gist) | *Private repo* |
+| **AI-Native Hackathon Starter Kit** | Starter for the KU × HASHED AI Native Hackathon (Dec 2026, 2-person team): try-it-now Next.js 16 presets, Vercel Analytics & feedback widget | [Live Starter](https://ku-hashed-hackathon-2026.vercel.app) |
 | **KakaoTalk Morning Weather Bot** | Serverless 07:30 KST weather & fine-dust briefing via GitHub Actions + Kakao REST API | [Repo](https://github.com/Jungur1/kakao-weather-bot) |
 | **Personal Portfolio Site** | Swiss Editorial portfolio showcasing playable demos, HFSS figures & architecture diagrams | [Live Site](https://jungur1.github.io/jungur1-portfolio/) · [Repo](https://github.com/Jungur1/jungur1-portfolio) |
+
+---
+
+## Leadership & Activities
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| **President** | Duet — 18th Student Council, Division of Interdisciplinary Studies (Class D) | 2025.12 – 2026 |
+| **Chair** | Special Committee on Advanced-Major Access (26-department statistics, peer-school survey, final report) | 2026.08 – 2026.11 |
+| **Member** | QUICK — Korea University Quantum Computing Society (HFSS/Q3D transmon & coupler team project) | 2026 – |
+| **Auditor** | Division Executive Committee financial audit | 2026 H2 |
+| **Student Ambassador** | 자음 — Division of Interdisciplinary Studies | 2025 – |
 
 ---
 
@@ -61,6 +77,6 @@ Building across **Quantum Hardware & FPGA/Verilog** and **AI-Native Production W
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Hardware & Physics** | Verilog HDL, FPGA (Spartan-7 / Vivado / Yosys), Ansys HFSS / Q3D, Python (`NumPy`, `SciPy`, `Qiskit`) |
-| **Web & Cloud** | TypeScript, Next.js, Vanilla PWA, Tailwind CSS, Firebase (Auth / Firestore RBAC), Vercel, GitHub Actions |
+| **Hardware & Physics** | Verilog HDL, FPGA (Spartan-7 / Vivado / Yosys), Ansys HFSS / Q3D, Python (`NumPy`, `SciPy`, `Qiskit`), learning Qiskit Metal & QICK |
+| **Web & Cloud** | TypeScript, Next.js, FastAPI, Android (Kotlin) widgets, Vanilla PWA, Tailwind CSS, Firebase (Auth / Firestore RBAC), Vercel, GitHub Actions |
 | **AI-Native Workflow** | Claude Code, Antigravity, Gemini / OpenAI / Anthropic APIs, Multimodal PDF & Audio Pipelines |
